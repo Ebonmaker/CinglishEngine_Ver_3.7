@@ -1,0 +1,126 @@
+{type text == on  || type text speed == 8 ||fontsquish == 9 || spoiler == on || fontsize == 28 || text == The Anatomy of Psychology || input ==}
+
+{fontsize == 18 || text == you awake tired and drained- much like any other morning, your body feels heavy as you climb out of bed, the heavy air not helping with this task. ||input ==}
+
+{text == as you sit on the corner of the bed, you feel a sense of unease, this small empty town you're forced living location due to your job relocating to a small town to save money || input ==}
+
+{text == before moving you were trying for a slightly more "presentable" area to live in, but instead you ended up in an old rotting house, about 3 miles away from the factory you work at || input ==}
+
+{text == your employers knew that such a sudden relocation without notice could result in a lawsuit- so as an obligation (or bribe) depending how you look at it- they will pay your rent indefinitely, you on the other hand knew the truth of having no money and being desperate for any work you could find... even if it means living where you are. || input == }
+
+{text == the house you're forced to live at is barely considered "livable" if you were to categorize it as such, but it was free... however you always had an uneasy feeling for some reason you cant put your finger on. || input ==}
+
+{text == 8 months pass || input ==}
+
+{text == Your house only smells of mildew and copper getting worse as the months pass, causing your nose to burn. The wallpaper peeling slowly off the walls like old velcro, showing mold and old boards underneath, the doorframe to your bedroom sagging slowly as if it will collapse any day. || input ==}
+ 
+{text == The lights in the center of your living room barely work, a surge of power form the factory- or so they said it was, damaged the power grid and left the town under-voltage leaving your light sockets to bleed power, as if a candle was lighting the room and not a dim orange bulb.|| input ==}
+
+{fontsize ==  || text == however the worst part was nothing was out of the ordinary- you have been living like this day in, day out the entire time since moving, your things still in boxes to prevent cross contamination. || input ==}
+
+{text == one thing you haven't been able to look past was the ever looming fog seemingly coming from the hills, and also where the factory resides however everyone just continues on, wearing respirators as they walk down the street... as if this was normal. || input ==}
+
+{text == as you were waking up for another day at this lifeless factory- || input ==}
+
+
+
+{fontsize == 34 || colour == red || text == KNOCK  || input ==} 
+
+{fontsize == 18 || colour == white || text == the knock made you jump- but you figure it was just a random noise, it wouldn't be the first time this house gave warning shots for its own collapse...  || input ==}
+{fontsize == 34 || colour == red || text == KNOCK KNOCK || input ==}
+
+{fontsize == 18 || colour == white || text == You looked at the front door as if it was an impossible puzzle, nobody has your address, nobody visits, maybe someone from the factory came to greet you? No the knocking was- too deliberate too mechanical for just someone to just come to talk- so what was outside? || input ==}
+
+{text == Your hand stops and hovers over the deadbolt before even thinking if it was a good idea to unlock the door. 
+OPTIONS:(open): open door (wait): wait it out (jump): Jump out the window}
+{multi choice == on}
+{input == open  || jump to == [openApartmentDoor] } 
+{input == wait  || jump to == [doNothing] }         
+{input == jump  || jump to == [jumpOutTheWindow] }  
+                                                    
+{multi choice == off}                               
+                                                   
+                                                    
+{label == [openApartmentDoor]}
+{text == you slowly unlock the deadbolt- the copper feeling warm compared to your ice cold hands || input == }
+
+{text == you hold your ear to the door, hearing nothing but dead air on the other side  || input ==} 
+
+{text == as you open the door, nobody was there, only the same rotten welcome mat you have seen on your front porch you always had, slightly moved like someone had caught their shoe on it- but this might have just been you last time you came home and didn't notice until now.  || input ==}
+
+{text == as you look back into your house it seems unfamiliar- this isn't like your normal feelings of unease and unfamiliarity it feels deeper more... unnatural, almost like looking at somewhere you've never seen and have spent almost every waking moment memorizing at the same time || input ==}
+
+{text == as you walk a step further in, a chill runs up your spine, you feel like at any second you might have the void of the dark entry swallow you whole and you wonder if it would be a better idea to start running- but at the same time, you don't feel like just giving up your house to your own paranoia... 
+OPTIONS: enter or run}
+
+
+{multi choice == on}
+{input == enter || jump to == [1EnterHouse]}
+{input == run || jump to == [1RunAway]}
+{multi choice == off}
+
+
+{label == [1EnterHouse]}
+{text == the room felt both hostile and empty at the same time, the cold damp floor smelling of the old rust and wet carpet you have gotten used to. you felt this all was a trap, but as you kept thinking what was the worst could happen?- you keep feeling like you are being watched, this didn't feel like something you should brush off- it felt like an instinct, as if you know you're in danger but every fiber of your body is telling you to ignore the urge to scream || input ==}
+
+{text == as you sit in the house- you want to tell yourself it's fine, nothing is out of the normal- but it was, the silence was too absolute- you dont hear any noise outside, no bugs or wind, no noise besides your own heartbeat and the static from the tv, however you didn't know what to do. no lights were on as you felt too afraid if you turned them on, you would see something standing in your room... || input == }
+
+{text == after sitting in agonizing silence- the gnawing feeling of anxiety was burning into back of your head, slowly chipping away at your resolve- your mind blurs until there was only two options you were comfortable with... do you:
+"search" or "ignore" the house?}
+{multi choice == on}
+{input == ignore || jump to == [IgnoreTheHouse]}
+{input == search || jump to == [SearchTheHouse]}
+{multi choice == off}
+{label == [IgnoreTheHouse]}
+{text == As you try to ignore your instinct to search the house to make sure it's safe, you begin to feel nauseous and mentally fuzzy... You noticed you left the front door open when coming back in and the house was now filled with fumes... || input ==}
+{variable (fumes) +1 ==}
+
+
+
+{label == [SearchTheHouse]}
+{text == as you look around you notice the front door was open and quickly close it- the less smog you have to breathe the better- despite how you feel about the house, breathing in mold and rust was better than whatever was in the air outside... || input ==}
+
+{text == }
+
+
+
+
+
+
+
+{label == [1RunAway]}
+{text == You sprint away from the house, nothing was visibly wrong but you feel it's too dangerous to stay || input ==}
+{variable(paranoia) +1 == || text == the roads were cracked and mossy with a wet almost organic sheen, both darkened and obscured by the heavy grey-brown mist surrounding the town you are in, it wasn't like this last time you were outside... || input == }
+{label == [WalkInhale] ||text == as you keep walking, you taste the metallic bitter taste of the air, your lungs feel like they are on fire as you have a hard time inhaling, the air coating the back of your throat like a powdery film and your eyes water and sting- a heavy reminder why people don't walk around during the day without respirators- but in the fear coated panic you had, grabbing a respirator wasn't on the forefront of your mind, why should it be? || input ==}  
+
+{label == [doNothing]}
+{text == as you wait- you hear footsteps circle around your house, it doesn't sound like a person, but it sure doesn't sound like an animal, all you can do by this point is wait... || input == }
+
+{text == your mind races for any rational reason something would be rushing around your house- it wasn't like you had anything to offer- a house held together by nothing, a nervous wreck of a person- no money, you had nothing to offer... unless it just wanted you.|| input ==}
+
+{text == the noise stops near your back door and as you think the coast might be clear- you hear the back door open...
+do you "run" or "wait"}
+{multi choice == on}
+{input == run || jump to == [2RunAway]}
+{input == wait || jump to == [HouseEnding]}
+{multi choice == off}
+{label == [2RunAway]}
+{text == Without any further thought you slam your front door open and sprint outside into the smog- not caring to look back if it were chasing you or not, all you cared about was getting away from the house, now occupied by anything from a squatter to some beast you wish not to even imagine.  || input ==}
+{jump to == [WalkInhale]}
+
+{label == [HouseEnding]}
+{text == as you wait hoping what came in was small- you were sorely mistaken, whatever tried to attack you was massive, banging its shoulders on the edges of the hallway- even as you tried to climb out the window it grabbed you violently by the skin of your back and ripping you apart to disembowel you, finishing you off by taking your head as a trophy... || input ==}
+{colour == red|| fontsize == 23 || text == Ending A || input ==}
+{change file == Dtn_file.cin}
+
+{label == [jumpOutTheWindow]}
+{text == you bounce off the window like an idiot- turns out its harder to break than you thought... as you lay there- you slowly bleed out from hitting your head on a sharp jagged piece of the floorboard on your fall down
+GAME OVER || input == end}
+
+
+
+
+
+
+
+
